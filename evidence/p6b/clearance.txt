@@ -1,0 +1,5 @@
+knee-6-1.8 False 1178 0.0 [] []
+{'samples': 451, 'minRad': -0.0037133906276693254, 'maxRad': 0.505435763556336, 'peakRelativeRadSec': 3.0209326520046833, 'bounds': [-2.9, 1.8], 'withinOrPast001Rad': 0, 'outside001Rad': 0, 'maxBeyondRad': 0}
+knee-12-2.15 False 1178 0.0 [] []
+knee-6-2.9 True 8620 0.0478 [76] [150]
+{'samples': 299, 'minRad': -0.0037133906276693254, 'maxRad': 2.5304192002607016, 'peakRelativeRadSec': 2.319958884075013, 'bounds': [-2.9, 2.9], 'withinOrPast001Rad': 0, 'outside001Rad': 0, 'maxBeyondRad': 0}

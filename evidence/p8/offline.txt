@@ -1,0 +1,10 @@
+[drop] steps=480 height=0.25 peak=5.8042469
+[editor navigation] supported drop result: PASS
+[editor navigation] drop preserved authored document: PASS
+[drop] steps=480 height=0.25 peak=5.8042469
+[editor navigation] supported drop result: PASS
+[editor navigation] drop preserved authored document: PASS
+opengl 6
+vulkan 3
+[editor navigation] worker and unchanged scene: PASS
+[editor navigation] worker and unchanged scene: PASS

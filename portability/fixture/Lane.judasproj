@@ -1,0 +1,7 @@
+JudasProject 1
+name "Studio P8"
+editor-2d "true"
+startup-scene "Scenes/lane.judas"
+assets-dir "Assets"
+scenes-dir "Scenes"
+saves-dir "Saves"

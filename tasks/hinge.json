@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "inputs": [
+    {
+      "source": "tilt",
+      "unit": "rad",
+      "scale": 1
+    },
+    {
+      "source": "angularRate",
+      "unit": "rad/s",
+      "scale": 1
+    }
+  ],
+  "output": {
+    "target": "torqueZ",
+    "unit": "N m",
+    "limit": 6
+  },
+  "teacher": {
+    "tilt": -3,
+    "angularRate": -0.65
+  }
+}

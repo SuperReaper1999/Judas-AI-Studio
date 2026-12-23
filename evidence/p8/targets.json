@@ -1,0 +1,81 @@
+{
+  "engine": "1c47bf313bd870178ab07b8747e818a88bec1c30",
+  "unit": "edc3355c3c7a9b71399a374adb47ee4ba7fd3b4db1adb9f0db4623a4855aff5f",
+  "checkpoint": "486397ec9d622b946ce2560baaaa8c196eebcc15e57a41ca0ef799dded162de9",
+  "browserReceipt": "6b2fe5cdbbaac4bb820b3374a99b5e3aaaa2bd1a763a65a5f8a5e91f75ac94dc",
+  "browserLinkMap": "34a78dd3cfa1d51e2c8640d8abf77630bd2cf76e563714a27fa055ec57792fcf",
+  "browserFiles": {
+    "README.txt": "d207a02768bd80bd106d4908d5e168aacc55b3a63a2aa1c4c730c853c5af9200",
+    "browser_package.py": "875aa061b103d3cca27f8f178b7f8893e6fd445e7b010a6c845fbbb9a72b1969",
+    "engine/licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "engine/licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+    "game-config.js": "aa3ebad5a5061313ab2e8c86affca8dc3e2ecf22f4212ae3034290a26d9b805b",
+    "game.data": "8cb4c92f008af03c617055a848b374ddee10eccbc45f691c19f913c1a92f91d9",
+    "game.data.gz": "9c8bd39672e1af2a718935f3937ed5a6c422c22af6c96771f4df9a30e0e461d0",
+    "game.data.js": "899ad7fa8ec4474216f3447bfd307e4c48fd9a366a037ec031c9dbb216e798f6",
+    "game.data.js.gz": "e8e4f884440a96e4c81a78be61926763ca71afabe9bdbd9a492e71522daabdda",
+    "index.html": "c8f29dc3d3dcabe88b123dc36ee2f06b794943b96184db5f5b2b8c02e9d32cdd",
+    "judas_browser.js": "e018149496a93cc92633001df32cf0faf8181332b23cd838c131b48b1273de5f",
+    "judas_browser.js.gz": "3e516a2b9d56729952563cd89760990e33b955fcc29d14f50132e0059c6708df",
+    "judas_browser.wasm": "160f7ef5f34742e389de05966b85a943215ca80e85363b2203648f920776dba1",
+    "judas_browser.wasm.gz": "7ef203fdb9777e468f62af7eb1133c69f8dab3805aafa4a65004be6e54b92aaa",
+    "licenses/ENGINE_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738",
+    "licenses/GLM-COPYING.txt": "62d2d642c7d054d4fb4c9b42faad617d6c88fcd91e317f8035aa9f277cc159c3",
+    "licenses/Judas-LICENSE.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+    "licenses/SDL-LICENSE.txt": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+    "licenses/compiler-rt-LICENSE.txt": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d",
+    "licenses/emscripten-LICENSE.txt": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86",
+    "licenses/libcxx-LICENSE.txt": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b",
+    "licenses/libcxxabi-LICENSE.txt": "e2b35be49f7284a45b7baca8fc7b3ab7440e7902392b2528a457816b5bb2a15c",
+    "licenses/libunwind-LICENSE.txt": "b5efebcaca80879234098e52d1725e6d9eb8fb96a19fce625d39184b705f7b6d",
+    "licenses/musl-COPYRIGHT.txt": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b",
+    "serve.py": "78b792c559fb95a905d8d5a3e48cc9af5f60bf346a8a007b5636258d37a14266"
+  },
+  "firefox": {
+    "version": "157.0",
+    "vectors": 1024,
+    "first": 201,
+    "restored": 186,
+    "tick": 45,
+    "max_delta": 0.0
+  },
+  "chromium": {
+    "version": "156.0.8078.4",
+    "vectors": 1024,
+    "first": 201,
+    "restored": 186,
+    "tick": 45,
+    "max_delta": 0.0
+  },
+  "browserBytes": 102101162,
+  "androidBuild": {
+    "linkMapSha256": {
+      "arm64-v8a": "6c5e650d7acbd7d660250bd80e20ac0db9ab2180f149f769e8acaa46f3d4b7c2"
+    },
+    "ndk": "28.2.13676358",
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.VIBRATE"
+    ],
+    "minSdk": 26,
+    "targetSdk": 36,
+    "developmentSigning": true
+  },
+  "android": {
+    "apk": "900f98ef1054c4cf71a12aa944f261139f935251a1dfa810732216d7afc45a73",
+    "bytes": 66803778,
+    "receipt": "88b8a4fedbab2c6db42c433be282f2c5ffd3a75be4f85f8289654ed07ef79fa0",
+    "notices": {
+      "assets/content/engine/licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "assets/content/engine/licenses/GLM-COPYING.txt": "62d2d642c7d054d4fb4c9b42faad617d6c88fcd91e317f8035aa9f277cc159c3",
+      "assets/content/engine/licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+      "assets/content/engine/licenses/SDL-LICENSE.txt": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+      "assets/content/engine/third_party/RUNTIME_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738"
+    },
+    "vectors": 1024,
+    "first": 201,
+    "restored": 186,
+    "tick": 45,
+    "max_delta": 0.0
+  }
+}

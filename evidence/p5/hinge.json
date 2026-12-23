@@ -1,0 +1,102 @@
+{
+  "checkpoint": "eecfee89b5273ee29984662b941ae9d75dd42265511ca39784f8d686f6c81504",
+  "sdk": "c0ab80a3a70ec5d501eadbef4ba51e743fb983d900604ac0a29453bc91a8affe",
+  "template": "6b95df043d42aee679d071b0254df586bd4bdaa8c3e2322df892e3989da35b39",
+  "runs": {
+    "rod1/support": {
+      "player": "6a44dadd4b5f6552cc3e6d205bef4465aed58f8e712a922097b0cedac5120999",
+      "log": "247834c9fbe23ec06f63d78bdec3c3af0a2090ce60e83330100d14307d16799b",
+      "episodes": 4
+    },
+    "rod2/teacher": {
+      "player": "9e535932caba9e3b2d1c8cb8a747abfa73e83494b8fe73d263dd340b399c05e9",
+      "log": "074e9518629de316e009a2b27fd0629e67c3d0d103f4a0d0b106ca3e77363db5",
+      "episodes": 16
+    },
+    "rod2/validation": {
+      "player": "229290dcc9f2e259869d346a4f8e65c11b188d5130ff15ec12dfaa036c679dd1",
+      "log": "21dcc6a3efed911111d507dcb938aa6fe9d258e4283c2db37ea3e494b068abf2",
+      "episodes": 32
+    },
+    "rodtest/test": {
+      "player": "fdb328e0b6d74de780171e4802e247c78ccb2a17eb63c6dce78a21abf7a890a8",
+      "log": "41ac42b9b041eae2ff902b6ba22393a3f34f82a427a3f2de1414499ef0a91817",
+      "episodes": 200
+    },
+    "rodplay/play": {
+      "player": "9986fb558da180899c78107c163539da9f9a0ed3505312b6a902b3a9b042e65d",
+      "log": "b930bfcf58419689fa44448586006a091b3340cce4ccf948f484185258bfe836",
+      "episodes": 2
+    },
+    "rodverify/verify": {
+      "player": "0f01fd6225277f58f3b7d7df18fa531192a1667dcebcd9a5890ce3560c45025e",
+      "log": "919e29997d5ab6a655f9124726f2c71da05d1c86368ea991af676ce5367aa21f",
+      "episodes": 2
+    },
+    "author5/Hinge/fit/validation": {
+      "player": "9126d36d9cf1fa3dba6d13e29beda6337232d11e100adbf132cdd97187ee3ce0",
+      "log": "4df523415b55ff987f2cf3fedbd19052556f40d9a60cd6f9caa1dc25a656f7f4",
+      "episodes": 32
+    }
+  },
+  "rod2/validation.json": {
+    "authored": {
+      "angle": 0.013045243380320549,
+      "pivot": 2.7332440680212528e-05,
+      "violations": 0
+    },
+    "clone": {
+      "angle": 0.013055820998084312,
+      "pivot": 2.900977050410952e-05,
+      "violations": 0
+    }
+  },
+  "rodtest/test.json": {
+    "authored": {
+      "angle": 0.012980486670029627,
+      "pivot": 0.00023111917397586841,
+      "violations": 0
+    },
+    "clone": {
+      "angle": 0.012960350648567728,
+      "pivot": 0.00024032622140261834,
+      "violations": 0
+    }
+  },
+  "author5/Hinge/fit/validation.json": {
+    "authored": {
+      "angle": 0.013045243380320549,
+      "pivot": 2.7332440680212528e-05,
+      "violations": 0
+    },
+    "clone": {
+      "angle": 0.013052956989929936,
+      "pivot": 2.9070538950331298e-05,
+      "violations": 0
+    }
+  },
+  "author5/Lane/lane.json": {
+    "weights": [
+      11.037832361251521,
+      -2.75405382540369
+    ],
+    "validation": [
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled",
+      "settled"
+    ]
+  }
+}

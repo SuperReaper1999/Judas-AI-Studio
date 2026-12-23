@@ -1,0 +1,130 @@
+{
+  "judas_physics_runner": "2fd2e3b1c6e583cc84417ed6034b9c1f823880c7ff93b248d215c26fd77af533",
+  "SDK_MANIFEST.json": "c58cf71d0a41300a175829d2ff3f4c2fdbb7f59fa85f6dd9fc8525c671381871",
+  "lane.py": "30368565ada144d75bd048744de7e30a7e32001a4a0dd605207c398a7d21cb57",
+  "P2.md": "6970007b0934ce7ed7e2b5c55c286bcd5c7d9033cbd0432a911e364ebee49aeb",
+  "train_seconds": 7.222414420997666,
+  "train_ticks": 703892,
+  "episodes": 1920,
+  "loop_ticks_per_s": 103240.34702304356,
+  "reset_p50_us": 19.207000150345266,
+  "reset_p95_us": 25.92899909359403,
+  "worst": {
+    "seed": 20088,
+    "score": 2.2875999895828842,
+    "effort": 0.07816816875224435,
+    "overshoot": 0.0,
+    "ticks": 233,
+    "reason": "settled"
+  },
+  "scores": {
+    "zero": {
+      "success": 0,
+      "boundary": 0,
+      "mean_seconds": null,
+      "fastest": null,
+      "slowest": null,
+      "effort": 0.0,
+      "overshoot": 0.0,
+      "score": -0.5000000000000003
+    },
+    "authored": {
+      "success": 100,
+      "boundary": 0,
+      "mean_seconds": 2.1889166666666666,
+      "fastest": 1.6333333333333333,
+      "slowest": 3.0083333333333333,
+      "effort": 0.8402968254042791,
+      "overshoot": 0.002806043600000001,
+      "score": 3.3066708952685775
+    },
+    "search42": {
+      "success": 100,
+      "boundary": 0,
+      "mean_seconds": 2.681583333333333,
+      "fastest": 2.183333333333333,
+      "slowest": 3.183333333333333,
+      "effort": 0.37603430863708004,
+      "overshoot": 0.012876158199500004,
+      "score": 3.344697279596551
+    },
+    "search43": {
+      "success": 100,
+      "boundary": 0,
+      "mean_seconds": 2.476916666666667,
+      "fastest": 1.9416666666666667,
+      "slowest": 3.0416666666666665,
+      "effort": 0.5108213043189942,
+      "overshoot": 0.0006121248500000079,
+      "score": 3.34916543951356
+    },
+    "search44": {
+      "success": 100,
+      "boundary": 0,
+      "mean_seconds": 2.7378333333333336,
+      "fastest": 2.183333333333333,
+      "slowest": 3.283333333333333,
+      "effort": 0.36652332590289866,
+      "overshoot": 0.003126266499999999,
+      "score": 3.349524249294587
+    }
+  },
+  "validation": {
+    "search42": {
+      "success": 50,
+      "boundary": 0,
+      "mean_seconds": 2.6593333333333335,
+      "fastest": 2.191666666666667,
+      "slowest": 3.125,
+      "effort": 0.3529089932050972,
+      "overshoot": 0.012211227660000018,
+      "score": 3.274596716909647
+    },
+    "search43": {
+      "success": 50,
+      "boundary": 0,
+      "mean_seconds": 2.4538333333333333,
+      "fastest": 1.9583333333333333,
+      "slowest": 2.9833333333333334,
+      "effort": 0.48260282777257596,
+      "overshoot": 0.0004871855400000069,
+      "score": 3.2796044029981513
+    },
+    "search44": {
+      "success": 50,
+      "boundary": 0,
+      "mean_seconds": 2.7148333333333334,
+      "fastest": 2.2,
+      "slowest": 3.225,
+      "effort": 0.34413920426766553,
+      "overshoot": 0.002836633500000015,
+      "score": 3.2788963981651333
+    }
+  },
+  "policies": {
+    "zero": [
+      0,
+      0
+    ],
+    "authored": [
+      4,
+      2
+    ],
+    "search42": [
+      0.9585816075718188,
+      0.8036026312441873
+    ],
+    "search43": [
+      1.5221409645587074,
+      1.083248672061169
+    ],
+    "search44": [
+      0.9766679725175487,
+      0.8463849412134927
+    ]
+  },
+  "winner": "search43",
+  "invalid_actions": 0,
+  "rss_kib": 20832,
+  "children_peak_kib": 33876
+}

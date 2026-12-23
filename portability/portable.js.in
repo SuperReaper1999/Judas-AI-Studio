@@ -1,0 +1,37 @@
+import {entity,world,saves,console} from 'judas';
+const locked=POLICY;
+const backup=[4,2,'authored'];
+function drive(p,e,v){return Math.max(-1,Math.min(1,p[0]*e-p[1]*v));}
+export default class {
+ presentationUpdate(){
+  world.setView({position:{x:0,y:0,z:20}, rotation:{w:1,x:0,y:0,z:0}},60,{projection:'orthographic',height:4,near:.01,far:100});
+ }
+ start(){
+  this.state={tick:0,u:0};
+  for(let i=0;i<32;i++){
+   const row=[];
+   for(let j=0;j<32;j++)row.push(drive(locked,(i-16)/8,(j-16)/8));
+   console.log('PV '+JSON.stringify([i,row]));
+  }
+ }
+ restore(){this.loading=false;console.log('PR '+JSON.stringify(this.state));}
+ fixedUpdate(dt){
+  if(!this.state.tick){
+   if(!this.request){this.request=saves.refresh();return;}
+   if(saves.busy)return;
+   if(!this.loading && saves.exists('lane-p8'))this.loading=saves.load('lane-p8');
+  }
+  if(this.loading)return;
+  const b=entity('1'),s=this.state,k=s.tick;
+  const x=b.transform.position.x,v=b.velocity.x;
+  const p=k<300?locked:backup;
+  const error=(k<300?entity('2').transform.position.x:-1.25)-x;
+  if(k%3===0){
+   s.u=drive(p,error,v);
+   if(k<=600)console.log('PT '+JSON.stringify([k,x,v,error,s.u,p[2]]));
+  }
+  s.tick++;
+  b.velocity={x:v+4*s.u*dt,y:0,z:0};
+  if(k===44)saves.save('lane-p8');
+ }
+}

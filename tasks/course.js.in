@@ -1,0 +1,57 @@
+// Utility order: settle before standing, clear the landing, approach, then strike.
+ route(k,p,m,a,e,dt){
+  const fence=world.entity('20').transform.position;
+  const target=world.entity('30');
+  const goal=target.transform.position;
+  const ignore={ignored:[e]};
+  const distance=p.z-fence.z;
+  const supported=m.supported;
+  let vz=0,vy=m.velocity.y,clip='Idle';
+  let mode=this.mode??'settle';
+  if(k>=this.done+24 && mode==='settle' && supported)mode='approach';
+  if(mode==='approach' && distance<=1.35 && supported){
+   const ground=physics.raycast({x:p.x,y:2.5,z:fence.z-1.35},{x:0,y:-1,z:0},3,ignore);
+   const clear=physics.sphereCast({x:p.x,y:.94,z:fence.z-.65},.30,{x:0,y:0,z:-1},1.2,ignore);
+   const top=physics.raycast({x:p.x,y:2.5,z:fence.z},{x:0,y:-1,z:0},3,ignore);
+   if(!ground || ground.entity.id!=='1' || clear || !top || top.entity.id!=='20' || top.point.y>1.05){
+    mode='blocked';
+   }else{
+    vy=Math.sqrt(2*9.81*(top.point.y+.26));
+    vz=-2.7*9.81/(2*vy);
+    this.launch=vz;
+    this.takeoff=k;
+    mode='flight';
+   }
+  }
+  if(mode==='flight' && k>this.takeoff+6 && supported){
+   mode=distance<-.45?'close':'blocked';
+  }
+  if(mode==='close' && p.z-goal.z<1.45 && supported){
+   mode='strike';this.strikeTick=k;
+  }
+  if(mode==='strike' && k-this.strikeTick>48)mode='complete';
+  if(mode==='approach'||mode==='close'){clip='Run';vz=-2.9;}
+  if(mode==='flight'){clip='Jump';vz=this.launch;}
+  if(mode==='strike')clip='Strike';
+  if(this.mode!==mode){
+   console.log('phase '+JSON.stringify([k,mode,p.z,p.y]));
+   this.mode=mode;
+  }
+  if(this.clip!==clip){
+   a.play(clip);a.loop=clip==='Run'||clip==='Idle';this.clip=clip;
+  }
+  m.velocity={x:0,y:vy,z:vz};
+  const sample=a.advance(dt);
+  if(sample.overflow)throw Error('animation events overflow');
+  for(const event of sample.events){
+   if(event.name!=='contact'||event.reverse||event.source!=='base'||event.weight<.5)continue;
+   const hit=physics.raycast({x:p.x,y:1,z:p.z-.35},{x:0,y:0,z:-1},2.1,ignore);
+   const allowed=mode==='strike' && !this.hit && hit?.entity?.id===target.id;
+   console.log('contactEvent '+JSON.stringify([k,event.clip,event.time,event.data,!!allowed]));
+   if(allowed){
+    hit.entity.applyImpulseAtPoint({x:0,y:2,z:-13},hit.point);
+    this.hit=true;
+   }
+  }
+  console.log('motion '+JSON.stringify([k,p.x,p.y,p.z,supported,distance,goal.z]));
+ }

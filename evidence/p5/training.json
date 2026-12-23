@@ -1,0 +1,188 @@
+{
+  "fit2-opengl": {
+    "file_sha256": "6c2f80827dc8a59c5797873f1c38ba7bbbce5cb2cd70c92fe130036cb273d7c1",
+    "payload_sha256": "f9b6af092678500e5399c2143d1b80e858edcd9807a76d070bcc0fedfa6532c5",
+    "result": {
+      "authored": {
+        "error": 0.1027968678111875,
+        "exits": 0,
+        "score": -0.104254102130899
+      },
+      "best": 4,
+      "candidate": {
+        "error": 0.10454947833322917,
+        "exits": 0,
+        "score": -0.10595165516489649,
+        "stage": 1,
+        "w": [
+          2.4316848777496576,
+          1.4408073293817238e-05
+        ]
+      },
+      "parent": null,
+      "task": {
+        "acceleration": 4,
+        "boundary": 4,
+        "features": [
+          "error:m/s",
+          "velocity:m/s"
+        ],
+        "objective": "velocity",
+        "range": 2,
+        "separation": 0.5,
+        "weights": [
+          1,
+          0,
+          0.01
+        ]
+      }
+    }
+  },
+  "fit2-vulkan": {
+    "file_sha256": "aceff7f7ee3dd9ee6f780b14c9729af345c7e580f9d2aa518980756e36db0938",
+    "payload_sha256": "a80b32916a5b01e3a210f2d13051230bf96bf153d4b9fd5c1f56cd6f70563742",
+    "result": {
+      "authored": {
+        "error": 0.1027968678111875,
+        "exits": 0,
+        "score": -0.104254102130899
+      },
+      "best": 4,
+      "candidate": {
+        "error": 0.10454947833322917,
+        "exits": 0,
+        "score": -0.10595165516489649,
+        "stage": 1,
+        "w": [
+          2.4316848777496576,
+          1.4408073293817238e-05
+        ]
+      },
+      "parent": null,
+      "task": {
+        "acceleration": 4,
+        "boundary": 4,
+        "features": [
+          "error:m/s",
+          "velocity:m/s"
+        ],
+        "objective": "velocity",
+        "range": 2,
+        "separation": 0.5,
+        "weights": [
+          1,
+          0,
+          0.01
+        ]
+      }
+    }
+  },
+  "tuned2-position": {
+    "file_sha256": "a43608d930f141f17debb0e29846ac3961ae63778fdb2eb0a75ca21b029267c7",
+    "payload_sha256": "23bfe8b02ba063a56c7b830ff975dc31bbae68f11df39a2cb65451a9207712f4",
+    "result": {
+      "authored": {
+        "error": 0.7978240471852396,
+        "exits": 0,
+        "score": -0.8812813528814202
+      },
+      "best": 1,
+      "candidate": {
+        "error": 0.7950752393531166,
+        "exits": 0,
+        "score": -0.8768529916038894,
+        "stage": 1,
+        "w": [
+          3.886412765220516,
+          -1.987182148088378
+        ]
+      },
+      "parent": null,
+      "task": {
+        "acceleration": 4,
+        "boundary": 4,
+        "features": [
+          "error:m",
+          "velocity:m/s"
+        ],
+        "objective": "position",
+        "range": 3,
+        "separation": 1,
+        "weights": [
+          1,
+          0.04,
+          0.1
+        ]
+      }
+    },
+    "player": "48614a988a5367b91b3966295a601923f83a5750ab97e363678437d2f34e149c",
+    "authored": {
+      "error": 0.8443064924197133,
+      "exits": 0,
+      "sha256": "40645d69eb1db8a77a6bc1f73b9812f2897ce06d9f73b5aa4f3641a10383377c"
+    },
+    "candidate": {
+      "error": 0.8426946307895616,
+      "exits": 0,
+      "sha256": "c3004d9d104e87d8d437ada24371655f3aebf68daf2e8871d49958f05e7e06a6"
+    }
+  },
+  "tuned2-fork": {
+    "file_sha256": "cc5066f730596d57520f74fab4ff803812022c51dc3f1d641565e24d9f267c7b",
+    "payload_sha256": "811ac565f89d760ac5e71a000de00ff73a3a29137a5bd9adc07f220ee5dc5252",
+    "result": {
+      "authored": {
+        "error": 0.10641057592604375,
+        "exits": 0,
+        "score": -0.12132134113242721
+      },
+      "best": 0,
+      "candidate": {
+        "error": 0.10819108207899306,
+        "exits": 0,
+        "score": -0.12254911293794002,
+        "stage": 1,
+        "w": [
+          2.4316848777496576,
+          1.4408073293817238e-05
+        ]
+      },
+      "parent": {
+        "digest": "f9b6af092678500e5399c2143d1b80e858edcd9807a76d070bcc0fedfa6532c5",
+        "reverse": 1,
+        "source": "fit2-opengl:4",
+        "w": [
+          2.4316848777496576,
+          1.4408073293817238e-05
+        ]
+      },
+      "task": {
+        "acceleration": 4,
+        "boundary": 5,
+        "features": [
+          "error:m/s",
+          "velocity:m/s"
+        ],
+        "objective": "velocity",
+        "range": 3,
+        "separation": 1,
+        "weights": [
+          1,
+          0,
+          0.1
+        ]
+      }
+    },
+    "player": "66d5c30f440caec0f11c298559092f19ecb927bc4159ada3aa174beffd99e560",
+    "authored": {
+      "error": 0.108867697601362,
+      "exits": 0,
+      "sha256": "754707db455ba70a4b6453db1f87431b505cd9e8c3bb535659953a21822e413f"
+    },
+    "candidate": {
+      "error": 0.1106256452379725,
+      "exits": 0,
+      "sha256": "6e8f5768a74e3028728c9c96f3532d446933305845c5106d3609ea0e8a7777b1"
+    }
+  }
+}

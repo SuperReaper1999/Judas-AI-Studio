@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "runner": "axis-v1",
+  "channels": [
+    [
+      "position",
+      "m"
+    ],
+    [
+      "velocity",
+      "m/s"
+    ],
+    [
+      "goal",
+      "m"
+    ]
+  ],
+  "action": [
+    "acceleration",
+    "normalized"
+  ],
+  "tasks": {
+    "stage": {
+      "objective": "position",
+      "features": [
+        "error:m",
+        "velocity:m/s"
+      ],
+      "range": 0.5,
+      "separation": 0.2,
+      "boundary": 3,
+      "acceleration": 6,
+      "weights": [
+        1,
+        0.1,
+        0.02
+      ],
+      "cues": [
+        0.75,
+        0.2,
+        -0.45
+      ]
+    }
+  }
+}

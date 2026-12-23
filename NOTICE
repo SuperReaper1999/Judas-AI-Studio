@@ -1,0 +1,10 @@
+AI Studio — a Judas plugin
+Copyright 2026 Conner/SuperReaper1999
+
+AI Studio includes original editor panels, training and evaluation tools,
+synthetic examples, policy data and code generation templates.
+The Studio licence is Apache License, Version 2.0.
+
+The plugin uses the public Judas editor ABI. Judas is a separate project.
+Judas copyright 2026 Conner/SuperReaper1999. The applicable MIT text is
+included as JUDAS-MIT.txt in built plugin bundles.

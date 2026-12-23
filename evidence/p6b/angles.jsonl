@@ -1,0 +1,6 @@
+{"label": "free-0", "samples": 299, "minRad": -0.0037134068272438453, "maxRad": 2.5113645795947703, "peakRelativeRadSec": 2.1936175018704556}
+{"label": "free-1", "samples": 299, "minRad": -0.0037134068272438453, "maxRad": 2.530261550718945, "peakRelativeRadSec": 2.1654613121804567}
+{"label": "wide-0", "samples": 299, "minRad": -0.0037133906276693254, "maxRad": 2.512582479172353, "peakRelativeRadSec": 2.2243349084139528, "bounds": [-2.9, 2.9], "withinOrPast001Rad": 0, "outside001Rad": 0, "maxBeyondRad": 0}
+{"label": "wide-1", "samples": 299, "minRad": -0.0037133906276693254, "maxRad": 2.5304192002607016, "peakRelativeRadSec": 2.319958884075013, "bounds": [-2.9, 2.9], "withinOrPast001Rad": 0, "outside001Rad": 0, "maxBeyondRad": 0}
+{"label": "restricted-0", "samples": 451, "minRad": -0.0037133906276693254, "maxRad": 1.8122317108241537, "peakRelativeRadSec": 3.822704697004545, "bounds": [-2.9, 1.8], "withinOrPast001Rad": 94, "outside001Rad": 12, "maxBeyondRad": 0.012231710824153641}
+{"label": "restricted-1", "samples": 451, "minRad": -0.0037133906276693254, "maxRad": 1.8178728792336125, "peakRelativeRadSec": 3.8200683381067586, "bounds": [-2.9, 1.8], "withinOrPast001Rad": 91, "outside001Rad": 13, "maxBeyondRad": 0.01787287923361247}

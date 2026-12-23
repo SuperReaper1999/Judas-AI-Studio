@@ -1,0 +1,722 @@
+{
+  "costs": [
+    51.430499999999995,
+    49.9585,
+    48.4062
+  ],
+  "profile": [
+    1,
+    10,
+    5
+  ],
+  "groups": {
+    "nominal": {
+      "base": {
+        "complete": 100,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 100,
+        "min_margin": 2.61,
+        "max_stop": 3.372,
+        "seconds": [
+          15.7,
+          17.975,
+          20.25
+        ],
+        "stop_m": [
+          3.27,
+          3.33,
+          3.372
+        ],
+        "steer_rms": [
+          0.0085,
+          0.01287,
+          0.0198
+        ],
+        "progress": [
+          86.068,
+          102.17,
+          118.266
+        ]
+      },
+      "fit": {
+        "complete": 100,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 100,
+        "min_margin": 2.459,
+        "max_stop": 5.752,
+        "seconds": [
+          14.45,
+          16.0,
+          17.25
+        ],
+        "stop_m": [
+          3.742,
+          4.9625,
+          5.752
+        ],
+        "steer_rms": [
+          0.0173,
+          0.025475,
+          0.02963
+        ],
+        "progress": [
+          86.068,
+          102.17,
+          118.266
+        ]
+      }
+    },
+    "loose": {
+      "base": {
+        "complete": 3,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 3,
+        "min_margin": 2.707,
+        "max_stop": 3.598,
+        "seconds": [
+          15.55,
+          18.8,
+          19.9
+        ],
+        "stop_m": [
+          3.571,
+          3.573,
+          3.598
+        ],
+        "steer_rms": [
+          0.00724,
+          0.00817,
+          0.00834
+        ],
+        "progress": [
+          86.068,
+          108.924,
+          116.603
+        ]
+      },
+      "fit": {
+        "complete": 3,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 3,
+        "min_margin": 2.542,
+        "max_stop": 6.288,
+        "seconds": [
+          14.45,
+          16.65,
+          17.1
+        ],
+        "stop_m": [
+          5.021,
+          5.984,
+          6.288
+        ],
+        "steer_rms": [
+          0.01486,
+          0.0154,
+          0.01963
+        ],
+        "progress": [
+          86.068,
+          108.924,
+          116.603
+        ]
+      }
+    },
+    "heavy": {
+      "base": {
+        "complete": 3,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 3,
+        "min_margin": 2.714,
+        "max_stop": 3.821,
+        "seconds": [
+          16.25,
+          19.5,
+          20.6
+        ],
+        "stop_m": [
+          3.781,
+          3.782,
+          3.821
+        ],
+        "steer_rms": [
+          0.01287,
+          0.01296,
+          0.01354
+        ],
+        "progress": [
+          86.068,
+          108.924,
+          116.603
+        ]
+      },
+      "fit": {
+        "complete": 3,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 3,
+        "min_margin": 2.708,
+        "max_stop": 6.246,
+        "seconds": [
+          15.05,
+          17.35,
+          17.85
+        ],
+        "stop_m": [
+          5.256,
+          6.064,
+          6.246
+        ],
+        "steer_rms": [
+          0.02066,
+          0.02088,
+          0.02403
+        ],
+        "progress": [
+          86.068,
+          108.924,
+          116.603
+        ]
+      }
+    },
+    "damage": {
+      "base": {
+        "complete": 3,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 3,
+        "min_margin": 2.713,
+        "max_stop": 3.285,
+        "seconds": [
+          15.7,
+          18.95,
+          20.05
+        ],
+        "stop_m": [
+          3.271,
+          3.283,
+          3.285
+        ],
+        "steer_rms": [
+          0.01126,
+          0.01136,
+          0.01239
+        ],
+        "progress": [
+          86.068,
+          108.924,
+          116.603
+        ]
+      },
+      "fit": {
+        "complete": 3,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 3,
+        "min_margin": 2.556,
+        "max_stop": 5.363,
+        "seconds": [
+          14.5,
+          16.85,
+          17.4
+        ],
+        "stop_m": [
+          4.614,
+          5.227,
+          5.363
+        ],
+        "steer_rms": [
+          0.02153,
+          0.02521,
+          0.02542
+        ],
+        "progress": [
+          86.068,
+          108.924,
+          116.603
+        ]
+      }
+    },
+    "grip": {
+      "base": {
+        "complete": 3,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 3,
+        "min_margin": 2.707,
+        "max_stop": 3.614,
+        "seconds": [
+          15.55,
+          18.8,
+          19.9
+        ],
+        "stop_m": [
+          3.587,
+          3.589,
+          3.614
+        ],
+        "steer_rms": [
+          0.00708,
+          0.00813,
+          0.00821
+        ],
+        "progress": [
+          86.068,
+          108.924,
+          116.603
+        ]
+      },
+      "fit": {
+        "complete": 3,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 0,
+        "refusal": 0,
+        "n": 3,
+        "min_margin": 2.539,
+        "max_stop": 6.327,
+        "seconds": [
+          14.45,
+          16.7,
+          17.1
+        ],
+        "stop_m": [
+          5.047,
+          6.02,
+          6.327
+        ],
+        "steer_rms": [
+          0.0142,
+          0.01547,
+          0.0196
+        ],
+        "progress": [
+          86.068,
+          108.924,
+          116.603
+        ]
+      }
+    },
+    "wheel": {
+      "base": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 2.859,
+        "max_stop": 0.043,
+        "seconds": [
+          1.3,
+          1.3,
+          1.3
+        ],
+        "stop_m": [
+          0.043,
+          0.043,
+          0.043
+        ],
+        "steer_rms": [
+          0.00093,
+          0.00096,
+          0.00135
+        ],
+        "progress": [
+          1.388,
+          1.805,
+          1.856
+        ]
+      },
+      "fit": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 2.859,
+        "max_stop": 0.043,
+        "seconds": [
+          1.3,
+          1.3,
+          1.3
+        ],
+        "stop_m": [
+          0.043,
+          0.043,
+          0.043
+        ],
+        "steer_rms": [
+          0.00093,
+          0.00096,
+          0.00135
+        ],
+        "progress": [
+          1.388,
+          1.805,
+          1.856
+        ]
+      }
+    },
+    "door": {
+      "base": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 3.08,
+        "max_stop": 0.0,
+        "seconds": [
+          1.2,
+          1.2,
+          1.2
+        ],
+        "stop_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steer_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "progress": [
+          1.388,
+          1.805,
+          1.856
+        ]
+      },
+      "fit": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 3.08,
+        "max_stop": 0.0,
+        "seconds": [
+          1.2,
+          1.2,
+          1.2
+        ],
+        "stop_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steer_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "progress": [
+          1.388,
+          1.805,
+          1.856
+        ]
+      }
+    },
+    "lost": {
+      "base": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 2.78,
+        "max_stop": 3.207,
+        "seconds": [
+          4.8,
+          4.8,
+          4.8
+        ],
+        "stop_m": [
+          3.157,
+          3.193,
+          3.207
+        ],
+        "steer_rms": [
+          0.01228,
+          0.01337,
+          0.01443
+        ],
+        "progress": [
+          12.325,
+          12.668,
+          12.702
+        ]
+      },
+      "fit": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 2.781,
+        "max_stop": 3.583,
+        "seconds": [
+          4.85,
+          4.85,
+          4.85
+        ],
+        "stop_m": [
+          3.442,
+          3.563,
+          3.583
+        ],
+        "steer_rms": [
+          0.00842,
+          0.01239,
+          0.01733
+        ],
+        "progress": [
+          12.668,
+          12.702,
+          13.657
+        ]
+      }
+    },
+    "stale": {
+      "base": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 3.08,
+        "max_stop": 0.0,
+        "seconds": [
+          1.2,
+          1.2,
+          1.2
+        ],
+        "stop_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steer_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "progress": [
+          1.388,
+          1.805,
+          1.856
+        ]
+      },
+      "fit": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 3.08,
+        "max_stop": 0.0,
+        "seconds": [
+          1.2,
+          1.2,
+          1.2
+        ],
+        "stop_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steer_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "progress": [
+          1.388,
+          1.805,
+          1.856
+        ]
+      }
+    },
+    "wall": {
+      "base": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 2.797,
+        "max_stop": 2.659,
+        "min_gap": 4.027,
+        "seconds": [
+          3.9,
+          4.45,
+          4.45
+        ],
+        "stop_m": [
+          1.74,
+          2.647,
+          2.659
+        ],
+        "steer_rms": [
+          0.00617,
+          0.0089,
+          0.00907
+        ],
+        "progress": [
+          6.911,
+          10.851,
+          10.951
+        ]
+      },
+      "fit": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 2.797,
+        "max_stop": 2.77,
+        "min_gap": 4.027,
+        "seconds": [
+          3.9,
+          4.4,
+          4.5
+        ],
+        "stop_m": [
+          1.74,
+          2.64,
+          2.77
+        ],
+        "steer_rms": [
+          0.00617,
+          0.008,
+          0.00984
+        ],
+        "progress": [
+          6.911,
+          10.851,
+          10.951
+        ]
+      }
+    },
+    "delay": {
+      "base": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 2.801,
+        "max_stop": 2.868,
+        "min_gap": 3.702,
+        "seconds": [
+          3.8,
+          4.55,
+          4.6
+        ],
+        "stop_m": [
+          1.848,
+          2.771,
+          2.868
+        ],
+        "steer_rms": [
+          0.00803,
+          0.00932,
+          0.0113
+        ],
+        "progress": [
+          8.276,
+          10.851,
+          10.951
+        ]
+      },
+      "fit": {
+        "complete": 0,
+        "collision": 0,
+        "departure": 0,
+        "jump": 0,
+        "intervention": 3,
+        "refusal": 3,
+        "n": 3,
+        "min_margin": 2.801,
+        "max_stop": 2.92,
+        "min_gap": 3.701,
+        "seconds": [
+          3.8,
+          4.5,
+          4.55
+        ],
+        "stop_m": [
+          1.85,
+          2.784,
+          2.92
+        ],
+        "steer_rms": [
+          0.00932,
+          0.0097,
+          0.01745
+        ],
+        "progress": [
+          8.276,
+          10.851,
+          10.951
+        ]
+      }
+    }
+  }
+}

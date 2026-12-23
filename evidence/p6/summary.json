@@ -1,0 +1,96 @@
+{
+  "nominal": 100,
+  "worstPivotStep": 0.040180702562998626,
+  "seconds": 240.4356744099997,
+  "reference-stock": {
+    "authored": {
+      "success": 1,
+      "release": 0,
+      "slip": 0.03160356127420634,
+      "torque2": 8179.146102366579,
+      "maxError": 0.3732519745826721,
+      "saturated": 0,
+      "walk": 1.019999921321869
+    },
+    "learned": {
+      "success": 1,
+      "release": 0,
+      "slip": 0.03051333224768056,
+      "torque2": 8137.582656046873,
+      "maxError": 0.3743022680282593,
+      "saturated": 0,
+      "walk": 1.0199999660253525
+    },
+    "lost": [],
+    "lower": 1,
+    "reductionPct": 0.5081636371268572
+  },
+  "reference-heavy": {
+    "authored": {
+      "success": 1,
+      "release": 0,
+      "slip": 0.0411298685939379,
+      "torque2": 9186.800239399055,
+      "maxError": 0.360742449760437,
+      "saturated": 0,
+      "walk": 1.0199999660253525
+    },
+    "learned": {
+      "success": 1,
+      "release": 0,
+      "slip": 0.041531040028600016,
+      "torque2": 8669.010142071724,
+      "maxError": 0.42213448882102966,
+      "saturated": 0,
+      "walk": 1.0199993699789047
+    },
+    "lost": [],
+    "lower": 1,
+    "reductionPct": 5.636239864090076
+  },
+  "test": {
+    "authored": {
+      "success": 24,
+      "release": 0,
+      "slip": 0.05530675495786612,
+      "torque2": 9199.037072905032,
+      "maxError": 0.3567636435230573,
+      "saturated": 0,
+      "walk": 1.0199999002118905
+    },
+    "learned": {
+      "success": 24,
+      "release": 0,
+      "slip": 0.056977135629825655,
+      "torque2": 8750.249614090768,
+      "maxError": 0.42082160090406734,
+      "saturated": 0,
+      "walk": 1.0199993627223496
+    },
+    "lost": [],
+    "lower": 24,
+    "reductionPct": 4.878635179502955
+  },
+  "injury": {
+    "authored": {
+      "success": 3,
+      "release": 5,
+      "slip": 0.09577524758376744,
+      "torque2": 5534.724741160085,
+      "maxError": 0.5769953280687332,
+      "saturated": 0,
+      "walk": 0.38249976583756506
+    },
+    "learned": {
+      "success": 4,
+      "release": 4,
+      "slip": 0.03874654197202895,
+      "torque2": 5011.438882304223,
+      "maxError": 0.6094677001237869,
+      "saturated": 0,
+      "walk": 0.5099997818470001
+    },
+    "lost": [],
+    "lower": 4
+  }
+}

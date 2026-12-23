@@ -1,0 +1,186 @@
+JudasScene 3
+settings
+  name "Live lane"
+  world-origin 0 0 0
+  sun-direction 0.4 0.7 0.35
+  sun-color 1 1 1
+  ambient 0.16 0.17 0.19
+  sun-enabled false
+  background-color 0.047 0.071 0.082
+  fidelity-policy none
+  next-id 100
+end
+
+object 1 "Controlled body"
+  position -0.218867302 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color 1 .65 .1
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.12,0.12],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":3,\"order\":0}"
+  body dynamic sphere
+  body.half-extents 0.05 0.05 0.05
+  body.radius 0.05
+  body.mass 1
+  body.friction 0
+  body.restitution 0
+  body.initial-velocity 0 0 0
+  body.managed false
+  body.compound-count 0
+  scripts 1
+  script.0.id 1
+  script.0.asset "c0ba146753964c2f884862217cdead01"
+  script.0.enabled true
+  script.0.properties "{}"
+end
+
+object 2 "Tolerance"
+  position 0.499915004 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .1 .65 .5
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.2,0.4],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":1,\"order\":0}"
+end
+
+object 3 "Axis"
+  position 0 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .55 .65 .8
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[6,0.03],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":0,\"order\":0}"
+end
+
+object 4 "Metre"
+  position -3 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .55 .65 .8
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.02,0.14],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":0,\"order\":0}"
+end
+
+object 5 "Metre"
+  position -2 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .55 .65 .8
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.02,0.14],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":0,\"order\":0}"
+end
+
+object 6 "Metre"
+  position -1 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .55 .65 .8
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.02,0.14],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":0,\"order\":0}"
+end
+
+object 7 "Metre"
+  position 0 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .55 .65 .8
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.02,0.14],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":0,\"order\":0}"
+end
+
+object 8 "Metre"
+  position 1 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .55 .65 .8
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.02,0.14],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":0,\"order\":0}"
+end
+
+object 9 "Metre"
+  position 2 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .55 .65 .8
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.02,0.14],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":0,\"order\":0}"
+end
+
+object 10 "Metre"
+  position 3 0 0
+  rotation 1 0 0 0
+  scale 1 1 1
+  render sprite
+  render.half-extents 0.5 0.5 0.5
+  render.radius 0.5
+  render.color .55 .65 .8
+  render.alpha 1
+  render.secondary-color 0.8 0.8 0.8
+  render.secondary-alpha 1
+  render.mesh-asset ""
+  render.texture-asset ""
+  render.sprite-v1 "{\"version\":1,\"size\":[0.02,0.14],\"pivot\":[0.5,0.5],\"rect\":[0,0,1,1],\"tint\":[1,1,1,1],\"flipX\":false,\"flipY\":false,\"nearest\":true,\"pixelSnap\":false,\"alphaPick\":true,\"ySort\":false,\"sortingLayer\":0,\"order\":0}"
+end

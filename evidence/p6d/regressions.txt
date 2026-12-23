@@ -1,0 +1,61 @@
+{
+  "normal": {
+    "press_N_per_palm_ticks_51_65": [
+      247.5407283678651,
+      252.17213568786977
+    ],
+    "max_pivot_step_m": 0.01416689157485962,
+    "max_pivot_height_m": 0.9789105653762817,
+    "last_palm_tick": 190,
+    "feet_N_ticks_200_220": 748.9502479841135,
+    "hip_dip_m": 0.13754552602767944,
+    "first_motor_tick": 300,
+    "handover_step_m": 0.0,
+    "supported_walk_m": 1.0199999660253525,
+    "prone_load_N_per_palm": [
+      15.457883094038282,
+      14.01299184720431
+    ]
+  },
+  "moderate": {
+    "press_N_per_palm_ticks_51_65": [
+      245.6990578174591,
+      242.64085140690443
+    ],
+    "max_pivot_step_m": 0.01416689157485962,
+    "max_pivot_height_m": 0.9829468727111816,
+    "last_palm_tick": 191,
+    "feet_N_ticks_200_220": 765.4628607444465,
+    "hip_dip_m": 0.11538815498352051,
+    "first_motor_tick": 300,
+    "handover_step_m": 0.0,
+    "supported_walk_m": 1.0199995636940002,
+    "prone_load_N_per_palm": [
+      17.635403674628055,
+      14.288756675752147
+    ]
+  },
+  "weak": {
+    "press_N_per_palm_ticks_51_65": [
+      67.05729353427887,
+      207.0566476508975
+    ],
+    "max_pivot_step_m": 0.005745598375187169,
+    "max_pivot_height_m": 0.16972512006759644,
+    "released_tick": 64
+  }
+}
+flat PASS
+{'max_step_m': 0.01871888009394691, 'max_head_centre_m': 0.6062703728675842, 'release_tick': 75, 'ceiling_m': 1.16}
+blocked PASS
+{'max_step_m': 0.023327916561413017, 'max_head_centre_m': 1.7842873334884644, 'palms_N_120_150': [177.3145646698052, 182.86485325545073], 'feet_N_225_250': [322.55786809210593, 311.72805334513004], 'motor_tick': 300, 'handover_m': 0.0, 'walk_m': 1.0200018882751465}
+supine PASS
+normal {'press_N': [247.5, 252.2], 'feet_N': [371.2, 377.7], 'head_y': 0.13434213399887085, 'foot_drift_m': 0.005064618622970564, 'individual_sole_m': [0.0038423652123962338, 0.007520543525905315], 'downhill_m': 0.0, 'palm_drift_m': [0.025077410891967612, 0.023721677617426353], 'max_step_m': 0.01416689157485962, 'release': [], 'motor_tick': 300, 'handover_m': 0.0, 'idle_m': 0.0, 'supported': True, 'walk_m': 1.0199999660253525}
+uphill {'press_N': [242.7, 246.2], 'feet_N': [401.2, 400.3], 'head_y': 0.20354437828063965, 'foot_drift_m': 0.01927989583804, 'individual_sole_m': [0.029956036038617632, 0.021892920223294626], 'downhill_m': -0.015276150894351304, 'palm_drift_m': [0.02423829833308394, 0.024304947761835873], 'max_step_m': 0.014628085102698273, 'release': [], 'motor_tick': 300, 'handover_m': 2.3283064365386963e-10, 'idle_m': 0.004754766821861267, 'supported': True, 'walk_m': 0.9893518835306168}
+downhill {'press_N': [261.1, 267.5], 'feet_N': [367.7, 365.3], 'head_y': 0.06410469114780426, 'foot_drift_m': 0.01571959031588031, 'individual_sole_m': [0.024759638082008897, 0.011668224959628274], 'downhill_m': 0.01143626868724823, 'palm_drift_m': [0.03239724054080378, 0.02664900031048415], 'max_step_m': 0.014460334292317325, 'release': [], 'motor_tick': 300, 'handover_m': 0.0, 'idle_m': 0.004804015159606934, 'supported': True, 'walk_m': 1.050864189863205}
+across {'press_N': [247.3, 238.4], 'feet_N': [384.8, 375.7], 'head_y': 0.13382451236248016, 'foot_drift_m': 0.010469208807024382, 'individual_sole_m': [0.010052633039938749, 0.0208940762517107], 'downhill_m': 0.006114669144153595, 'palm_drift_m': [0.023640895735875106, 0.02192890074535532], 'max_step_m': 0.01416891280907499, 'release': [], 'motor_tick': 300, 'handover_m': 0.0, 'idle_m': 0.004800464957952499, 'supported': True, 'walk_m': 1.0200002193450928}
+slopes PASS
+forward walk
+backward walk
+side passive
+chest passive

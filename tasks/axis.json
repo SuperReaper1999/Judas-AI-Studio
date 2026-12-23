@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "runner": "axis-v1",
+  "action": [
+    "acceleration",
+    "normalized"
+  ],
+  "channels": [
+    [
+      "position",
+      "m"
+    ],
+    [
+      "velocity",
+      "m/s"
+    ],
+    [
+      "goal",
+      "m"
+    ]
+  ],
+  "tasks": {
+    "lane": {
+      "objective": "position",
+      "range": 2,
+      "separation": 0.5,
+      "boundary": 3,
+      "acceleration": 4,
+      "features": [
+        "error:m",
+        "velocity:m/s"
+      ],
+      "weights": [
+        1,
+        0.04,
+        0.01
+      ]
+    },
+    "wide": {
+      "objective": "position",
+      "range": 3,
+      "separation": 1,
+      "boundary": 4,
+      "acceleration": 4,
+      "features": [
+        "error:m",
+        "velocity:m/s"
+      ],
+      "weights": [
+        1,
+        0.04,
+        0.01
+      ]
+    },
+    "reverse": {
+      "objective": "velocity",
+      "range": 2,
+      "separation": 0.5,
+      "boundary": 4,
+      "acceleration": 4,
+      "features": [
+        "error:m/s",
+        "velocity:m/s"
+      ],
+      "weights": [
+        1,
+        0,
+        0.01
+      ]
+    }
+  }
+}

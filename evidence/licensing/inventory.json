@@ -1,0 +1,460 @@
+{
+  "android": {
+    "apk": "900f98ef1054c4cf71a12aa944f261139f935251a1dfa810732216d7afc45a73",
+    "native": {
+      "lib/arm64-v8a/libSDL2.so": "ce33d8d9445ea91b36fa9add4c05b49857e8564e60f8544d28dec866fd7eae54",
+      "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+      "lib/arm64-v8a/libmain.so": "4b97b0308b1b091b528bb13e6d267c86fb549b2c6052f632f3a64bb21c997677"
+    },
+    "notices": {
+      "assets/content/engine/licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "assets/content/engine/licenses/GLM-COPYING.txt": "62d2d642c7d054d4fb4c9b42faad617d6c88fcd91e317f8035aa9f277cc159c3",
+      "assets/content/engine/licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+      "assets/content/engine/licenses/SDL-LICENSE.txt": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+      "assets/content/engine/third_party/RUNTIME_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738"
+    }
+  },
+  "browser": {
+    "notices": {
+      "engine/licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "engine/licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+      "licenses/ENGINE_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738",
+      "licenses/GLM-COPYING.txt": "62d2d642c7d054d4fb4c9b42faad617d6c88fcd91e317f8035aa9f277cc159c3",
+      "licenses/Judas-LICENSE.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+      "licenses/SDL-LICENSE.txt": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+      "licenses/compiler-rt-LICENSE.txt": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d",
+      "licenses/emscripten-LICENSE.txt": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86",
+      "licenses/libcxx-LICENSE.txt": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b",
+      "licenses/libcxxabi-LICENSE.txt": "e2b35be49f7284a45b7baca8fc7b3ab7440e7902392b2528a457816b5bb2a15c",
+      "licenses/libunwind-LICENSE.txt": "b5efebcaca80879234098e52d1725e6d9eb8fb96a19fce625d39184b705f7b6d",
+      "licenses/musl-COPYRIGHT.txt": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b"
+    },
+    "receipt": "6b2fe5cdbbaac4bb820b3374a99b5e3aaaa2bd1a763a65a5f8a5e91f75ac94dc"
+  },
+  "bundles": {
+    "ai-studio": {
+      "binary": {
+        "needed": [
+          "libc.so.6"
+        ],
+        "sha256": "bb07e1a819449a47e281e0f1560673751bcc148e70bc607d40cb1c9fff17fdad"
+      },
+      "notices": {
+        "JUDAS-MIT.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+        "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "047d2cb98f3b0843c86451f636be36eb0dd631d02ebb7223cd2ed731ef1b71a0"
+      }
+    },
+    "ai-studio.lane": {
+      "binary": {
+        "needed": [
+          "libc.so.6"
+        ],
+        "sha256": "3b069c94ecb8d2ecdb6c3413408953cb8ac56d37b7e73b5cd177a6b4ba032b09"
+      },
+      "notices": {
+        "JUDAS-MIT.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+        "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "047d2cb98f3b0843c86451f636be36eb0dd631d02ebb7223cd2ed731ef1b71a0"
+      }
+    },
+    "ai-studio.tasks": {
+      "binary": {
+        "needed": [
+          "libc.so.6"
+        ],
+        "sha256": "761dc9c46e60490cbd1fd3062f734924e0a674ef73c4a373b637bd739bd85159"
+      },
+      "notices": {
+        "JUDAS-MIT.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+        "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "047d2cb98f3b0843c86451f636be36eb0dd631d02ebb7223cd2ed731ef1b71a0"
+      }
+    }
+  },
+  "files": 185,
+  "games": {
+    "circuit": {
+      "assets": [
+        "Assets/UI/workshop.judasui",
+        "Assets/Models/tread.obj",
+        "Assets/Scripts/vehicle-driver.js",
+        "Assets/Terrain/offroad.judasterrain",
+        "Assets/Scripts/workshop.js",
+        "Assets/Scripts/layout.js",
+        "Assets/Fonts/DejaVuSans.ttf"
+      ],
+      "binary": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "0b3ea313ec0eaef783ebc6837f06233746f6ca34e0a84ec8a5ec1f341c578b7e"
+      },
+      "buildReceipt": "7c2334f78a891cf81cc87c4cdf9fba9782fe8315199b3af41eb8fe2cd5cf9b0f",
+      "dependencyReceipt": "e44e203b84f86fa5aab734cf039c70bf7e5e536c6bc52b6614874d987de5df94",
+      "notices": {
+        "licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+        "licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+        "third_party/RUNTIME_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738",
+        "third_party/vulkan/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "third_party/vulkan/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "third_party/vulkan/PROVENANCE.json": "e3b5f5a0b0df59ce2a9ecbed4adbbece795633c81917d2724c4e726a05f9bef0",
+        "third_party/vulkan/glslang-copyright.txt": "c9b0641e1b752ec1ee888ecd1327d7b74120fcd12f3756544e7a268aeb6a3582",
+        "third_party/vulkan/spirv-tools-copyright.txt": "96bf43b6c019d8a2912e2d9396511bb87a6bb950321dca1af806d3370548d457"
+      }
+    },
+    "clone": {
+      "assets": [
+        "Assets/replay.js"
+      ],
+      "binary": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "50983a6ee1b1c905975f7d53f53b52638cb0cf5bf6401c3a924c62e5be6d6123"
+      },
+      "buildReceipt": "dd1b683d8c32e8285b31cb5dce15935e6af9f2c68d621d303224e0b3349a4548",
+      "dependencyReceipt": "ba5c13cd3cbebcfa282b6fca2e6202f811dbee2244342faa44b92c42fe3f8a0a",
+      "notices": {
+        "licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+        "licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+        "third_party/RUNTIME_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738",
+        "third_party/vulkan/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "third_party/vulkan/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "third_party/vulkan/PROVENANCE.json": "e3b5f5a0b0df59ce2a9ecbed4adbbece795633c81917d2724c4e726a05f9bef0",
+        "third_party/vulkan/glslang-copyright.txt": "c9b0641e1b752ec1ee888ecd1327d7b74120fcd12f3756544e7a268aeb6a3582",
+        "third_party/vulkan/spirv-tools-copyright.txt": "96bf43b6c019d8a2912e2d9396511bb87a6bb950321dca1af806d3370548d457"
+      }
+    },
+    "hinge": {
+      "assets": [
+        "Assets/rod.js"
+      ],
+      "binary": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "229290dcc9f2e259869d346a4f8e65c11b188d5130ff15ec12dfaa036c679dd1"
+      },
+      "buildReceipt": "fa035b3d2f20abe3e6dfd7f8a4a64d49c9e1abf5a7d4fc090a57eb08369a3fe0",
+      "dependencyReceipt": "b7767ac786e6449ee9fb44ecfc60740e7d6b8f5ede46e33a9e7a608f50b385b9",
+      "notices": {
+        "licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+        "licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+        "third_party/RUNTIME_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738",
+        "third_party/vulkan/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "third_party/vulkan/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "third_party/vulkan/PROVENANCE.json": "e3b5f5a0b0df59ce2a9ecbed4adbbece795633c81917d2724c4e726a05f9bef0",
+        "third_party/vulkan/glslang-copyright.txt": "c9b0641e1b752ec1ee888ecd1327d7b74120fcd12f3756544e7a268aeb6a3582",
+        "third_party/vulkan/spirv-tools-copyright.txt": "96bf43b6c019d8a2912e2d9396511bb87a6bb950321dca1af806d3370548d457"
+      }
+    },
+    "lane": {
+      "assets": [
+        "Assets/replay.js"
+      ],
+      "binary": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "108d35a5178dd2237b20e9291370f5377e927d8f3ab34cd1bf12d8eca688bc0c"
+      },
+      "buildReceipt": "d0d43b2c1fd8fc982aaa6a66084d61f20e5e5a7513909e501ca1de4d9cea5c69",
+      "dependencyReceipt": "cfa763829c37fa45bfc672baf0e4749b846bbc43374718b9ff1df59d40a3726b",
+      "notices": {
+        "licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+        "licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+        "third_party/RUNTIME_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738",
+        "third_party/vulkan/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "third_party/vulkan/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "third_party/vulkan/PROVENANCE.json": "e3b5f5a0b0df59ce2a9ecbed4adbbece795633c81917d2724c4e726a05f9bef0",
+        "third_party/vulkan/glslang-copyright.txt": "c9b0641e1b752ec1ee888ecd1327d7b74120fcd12f3756544e7a268aeb6a3582",
+        "third_party/vulkan/spirv-tools-copyright.txt": "96bf43b6c019d8a2912e2d9396511bb87a6bb950321dca1af806d3370548d457"
+      }
+    },
+    "recovery": {
+      "assets": [
+        "Assets/scripts/lab.js",
+        "Assets/models/performer.judasmodel"
+      ],
+      "binary": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "ab8e0680cf44da0391537923c66d6164a72d2b10fa5b8c5da33b6f96e1baea95"
+      },
+      "buildReceipt": "0d2138096f33f9d79f59f4430ac71a907c760b32eed534b8717af14fd2d3590b",
+      "dependencyReceipt": "88600b8555cbc3c44ca37a94df90f3ede47136aae76e255d724ae2a68f8ab03f",
+      "notices": {
+        "licenses/DejaVuSans.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+        "licenses/Judas.txt": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+        "third_party/RUNTIME_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738",
+        "third_party/vulkan/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "third_party/vulkan/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "third_party/vulkan/PROVENANCE.json": "e3b5f5a0b0df59ce2a9ecbed4adbbece795633c81917d2724c4e726a05f9bef0",
+        "third_party/vulkan/glslang-copyright.txt": "c9b0641e1b752ec1ee888ecd1327d7b74120fcd12f3756544e7a268aeb6a3582",
+        "third_party/vulkan/spirv-tools-copyright.txt": "96bf43b6c019d8a2912e2d9396511bb87a6bb950321dca1af806d3370548d457"
+      }
+    }
+  },
+  "sdk": {
+    "binaries": {
+      "judas": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "865c8d6b1c803e5c29f0faf0fb07609f4c24e7a1d13acafbec706c720e56ba04"
+      },
+      "judas_collision_cook": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "1fc1a1820dc13ecc88254a075555710fbde4b4d8c3070a46ce4e02920a0608d9"
+      },
+      "judas_cook": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "88aa72aac72d5917648c00aa43fc0902fe930899f8a29bbdfdb183f240919840"
+      },
+      "judas_deformable_bake": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "36bf7d962617bd3827e529b93a369992ba118eff8dc61dbc2b02e5784842197d"
+      },
+      "judas_editor": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "e99a1b56cab36b63890c621b0d84278e36375b95342db8e9e82d29ab38ae2321"
+      },
+      "judas_environment_bake": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "96594f87b33c07f3bf4ae0afb83b4cb61d3d893df4b16aa3f7586bccdc8730bd"
+      },
+      "judas_export": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "140cb46386fb7b1ff343fe0eb109d62947287fef84291d019eb5fcfa0088f834"
+      },
+      "judas_mod": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "53374c848315225c6553af9b480ca76a9e93e37de9f515b8d6d242ebdf48fb77"
+      },
+      "judas_model_import_cli": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "7fa0a0cff274e63f6f3234f79ee3f3185aa8dd7d8aa8cbfd05ba56e3bcbae229"
+      },
+      "judas_navigation_bake": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "5176ffd074256b53240befead8de383daad1c328a2ce338a3f9a8ba9fb9b7c90"
+      },
+      "judas_physics_runner": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "929038b18faa8741e5ef7845f98308377b3f42ea81143ca3609f67eb0fb5e9c4"
+      },
+      "judas_save": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "532171a4f71300e9ab346e8be3237d0750e05b99826dc7776f8fd3a507f78da7"
+      },
+      "judas_scene_author": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "9ad8e2804916434beac4fd31b679364e078ea7805a91db3835adb8159168beab"
+      },
+      "judas_script_check": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "ad0d69188875fe67b39ca21769265e04c9e412f5841cf6bf01212171d5ed59fe"
+      },
+      "judas_server": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "f5e22cbc6b15126124cb600b1c4d2740343eca9975adfab2900782e3e99d6b3b"
+      },
+      "judas_terrain_author": {
+        "needed": [
+          "libvulkan.so.1",
+          "libSDL2-2.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sha256": "b82d0bbc40a3b139a8b2697f7e84e9d6988e072f86ae633484c3ec9acdba60cd"
+      }
+    },
+    "manifest": "c0ab80a3a70ec5d501eadbef4ba51e743fb983d900604ac0a29453bc91a8affe",
+    "notices": {
+      "LICENSE": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+      "assets/editor/DejaVuSans-LICENSE.txt": "e81d9dced49fea2a7d576cbea283873de58563c5d488f954deb282843c3ea79c",
+      "assets/fonts/DejaVuSans-LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "docs/judasjs/examples/developer_workflows/Assets/fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "docs/judasjs/examples/developer_workflows/LICENSE": "0b57ff108ca9cefafc253e848d02e7e6b9ae7c84951961d9712dff6e3aa6533d",
+      "projects/basic_water_lab/Assets/fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/connected_workshop/Assets/fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/graffiti_workshop/Assets/fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/hair_fur_lab/Sources/LICENSE.txt": "3bb20fb811c4ba8b21f93ef1d48144a20b8467a44098fab375d73a6abdb8271e",
+      "projects/lucifer_workshop/Assets/Fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/particle_v2_lab/Assets/fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/renderer_v2_lab/Assets/fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/terrain_v2_planet_workshop/Assets/fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/terrain_v2_planet_workshop/Assets/terrain/REUSED_MATERIAL_NOTICES.txt": "1d3666f0b6b54adb31bdee3da0ef2d3bcee7704cfaafad70cb392c5eec5b6743",
+      "projects/terrain_v2_workshop/Assets/fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/terrain_v2_workshop/Assets/terrain/REUSED_MATERIAL_NOTICES.txt": "1d3666f0b6b54adb31bdee3da0ef2d3bcee7704cfaafad70cb392c5eec5b6743",
+      "projects/vehicle_v2_workshop/Assets/Fonts/LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "projects/willow_town/ASSET_LICENSE.txt": "cb17de37953a0fae456cd02a55dc57b094391f9aca13e358d6fafc7a0bdac309",
+      "share/judas/compiler/parser/LICENSE.txt": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47",
+      "share/judas/compiler/parser/ThirdPartyNoticeText.txt": "1af3c68039c57e539422da82a4faada506ce6d0ea6f90e0b699d02dbcdb7a90c",
+      "third_party/RUNTIME_NOTICES.txt": "6ab70ee3a0482ec4967ecddc05df11c96679ffa9e26cc68c6b11c40eeb05c738",
+      "third_party/android/GLM-COPYING.txt": "62d2d642c7d054d4fb4c9b42faad617d6c88fcd91e317f8035aa9f277cc159c3",
+      "third_party/android/SDL-LICENSE.txt": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+      "third_party/imgui/LICENSE.txt": "c80c5789748d955c4a650562baa0d750494e2c7128c2ca66aaebe2e3c4e198bf",
+      "third_party/vulkan/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "third_party/vulkan/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "third_party/vulkan/PROVENANCE.json": "e3b5f5a0b0df59ce2a9ecbed4adbbece795633c81917d2724c4e726a05f9bef0",
+      "third_party/vulkan/glslang-copyright.txt": "c9b0641e1b752ec1ee888ecd1327d7b74120fcd12f3756544e7a268aeb6a3582",
+      "third_party/vulkan/spirv-tools-copyright.txt": "96bf43b6c019d8a2912e2d9396511bb87a6bb950321dca1af806d3370548d457",
+      "third_party/windows/README.md": "9a30836908bfffd1892b66f3d8ad1e0f97fa7f419563618fb32956039da1b077"
+    }
+  },
+  "source": "78a261c600cc7a58817eb2f0c061987582215529"
+}

@@ -1,0 +1,14 @@
+{
+  "sdk": "a38e0cfb28c395f0b3e2c5e9a7e44f0c73e8f9ef",
+  "engine": "1c47bf313bd870178ab07b8747e818a88bec1c30",
+  "hashes": {
+    "judas": "865c8d6b1c803e5c29f0faf0fb07609f4c24e7a1d13acafbec706c720e56ba04",
+    "judas_editor": "e99a1b56cab36b63890c621b0d84278e36375b95342db8e9e82d29ab38ae2321",
+    "judas_export": "140cb46386fb7b1ff343fe0eb109d62947287fef84291d019eb5fcfa0088f834",
+    "workshop.judas": "77bd7b3d1992d9a9a43ea2f11fe0d4ef790f48c1a3fb4cbc9569c2b767be9d0a",
+    "vehicle-driver.js": "ea6414c0addb47c9eb47eda39639f0c55c1df5b93038a2f4888fda722a960e44",
+    "workshop.js": "21df6239911be559290c7af35debc0cc6585f3cfec0c54d710e3a049fd3db077"
+  },
+  "editor_prefix_samples": 139,
+  "export_samples": 319
+}
