@@ -1,6 +1,6 @@
 # CPU pilot handoff
 
-Partial P5. Read PROTOCOL.md before interpreting the results. Use the
+For interactive training, start with [Train](TRAINING.md). For the original CPU pilot, read PROTOCOL.md before interpreting the results. Use the
 source-hidden SDK and isolated directories described in game/README.md.
 Supply an existing fresh P4 fixture as BASE. Run only on local trusted
 inputs. This importer checks synthetic teacher replay and rejects shifted
@@ -14,13 +14,16 @@ python3 -B worker/export_clone.py "$SDK" "$BASE" out/pilot5 out/clone51
 ```
 
 Run inside the workspace guard. Keep the existing outputs and choose fresh
-names for repeat runs. The locked checkpoint hash is pinned to this run.
+names for repeat runs. The exporter accepts the exact original pilot lock
+or the [verified 2.6 lock](../evidence/sdk26/locked.json) on its corresponding
+SDK. Changing even one byte rejects the file. A fresh run on another
+platform can differ. Keep the lock frozen when comparing results.
 Use JUDAS_EDITOR_PLUGIN with the absolute path to review.so and explicitly
 enable the trusted plugin in Window → Editor plugin. The panel compares
 the stationary failed control and a successful clone at different seeds.
 Use Next 250 ms and toggle effort penalty to preview changed reward on
-frozen actions. Task definitions live in axis.json. The UI does not yet
-author new tasks, persist reward changes or start P5 training.
+frozen actions. Task definitions live in axis.json. Use the separate [Bindings](HINGE.md) and [Train](TRAINING.md) panels
+for authoring and training. The review panel only previews changes.
 
 ## Outcomes
 

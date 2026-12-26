@@ -4,7 +4,19 @@ A fictional NPC drives a flat closed course on the stock Workshop combustion cha
 
 ## Run with the Linux SDK
 
-Use the package identified in the evidence and a matching stock Vehicles V2 Workshop source. Set J to the absolute Judas checkout path and B to the absolute SDK path. Run from the Studio root with fresh output names and no inherited test harness environment. The matrix launches 269 short SDK player processes serially. The package check creates a new project and moves its exported game before launch.
+The [2.6 Linux SDK](../README.md#open-ai-studio) includes Vehicles V2 Workshop.
+Studio creates an editable project under `out/` even when the SDK is read-only.
+For a short check use the locked profile on one layout, including wheel loss,
+manual braking, Editor Play and a relocated export on both renderers.
+
+```sh
+B="$HOME/.local/share/Judas/SDKs/2.6.0-alpha.1"
+python3 -B tests/circuit_sdk.py "$B" circuit-one
+"$B/judas_editor" out/circuit-one/game/Vehicle_V2_Workshop.judasproj
+```
+
+For the full sweep use `J="$B"` to take the Workshop from the SDK as well.
+The original development results below retain their own source identity. Run from the Studio root with fresh output names and no inherited test harness environment. The matrix launches 269 short SDK player processes serially. The package check creates a new project and moves its exported game before launch.
 
 ```sh
 python3 -B tasks/circuit_eval.py "$J" "$B" circuit-test

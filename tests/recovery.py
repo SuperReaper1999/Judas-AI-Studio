@@ -20,8 +20,12 @@ cancelled = json.loads((folder/'cancelled.json').read_bytes())
 completed = json.loads((folder/'checkpoint.json').read_bytes())['data']['records']
 assert completed[:len(cancelled['records'])] == cancelled['records']
 assert len(completed) == job.TOTAL
-original = root/'out/lane/episodes.z'
-if original.exists():
+direct = Path(sys.argv[3]).resolve() if len(sys.argv) == 4 else root/'out/lane'
+original = direct/'episodes.z'
+if len(sys.argv) == 4 or original.exists():
+    report = json.loads((direct/'report.json').read_text())
+    for key in ('judas_physics_runner','SDK_MANIFEST.json'):
+        assert report[key] == job.lane.digest(sdk/key), 'Use a fresh worker/lane.py reference from this SDK'
     records = zlib.decompress(original.read_bytes()).splitlines()
     assert len(records) == len(completed)
     for raw, stored in zip(records,completed):

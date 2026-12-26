@@ -1,15 +1,14 @@
 # P5 • authoring a bounded training run
 
-From the Studio repository use the verified ABI 5 Linux SDK from Judas
-a38e0cfb28c395f0b3e2c5e9a7e44f0c73e8f9ef. Keep Studio out/ under
-4 GiB, each new run below 1 GiB and 5 GiB free. The launcher checks the
+Use the [shared 2.6 Linux SDK](../README.md#open-ai-studio). Keep `out/`
+below 3 GiB, each run below 1 GiB and at least 6 GiB free. The launcher checks the
 SDK, compiles a trusted in-process panel and configures one explicit
 CPU worker. Use the workspace guard for the commands below. Supply a
 trusted SDK and project. Never enable unfamiliar native code.
 
 ```sh
-python3 -B train.py "$SDK" "$PROJECT" attempt1
-python3 -B train.py "$SDK" "$PROJECT" attempt2 --fork attempt1:4
+python3 -B studio.py --run attempt1
+python3 -B studio.py --run attempt2 --fork attempt1:4
 ```
 
 Enable the trusted panel under Window → Editor plugins. In Edit mode,

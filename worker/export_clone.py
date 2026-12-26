@@ -1,4 +1,5 @@
 """Verify the pinned clone or explicitly selected Studio checkpoint in a fresh ordinary P4 game fixture."""
+import hashlib
 import json
 import math
 import os
@@ -36,9 +37,20 @@ if len(sys.argv)==6:
     requested='session-v1'
 else:
     lock=run/'locked.json'
-    check(digest(lock)=='e5cbec37ee53c6a8817bfa57c9fab6bb0f0defe7ba9908ddcf6a44715eb578ca','unknown checkpoint')
-    w=json.loads(lock.read_text())['lane']['clone']
-    requested='clone-v1'
+    # Two independently replayed checkpoints. Verify the exact bytes we consume.
+    with lock.open('rb') as stream:
+        raw = stream.read(8193)
+    sha = hashlib.sha256(raw).hexdigest()
+    if sha == '0f9e488dd448eece1ed197a4009466cdf39c370e0f3cf06231069e2004331a0e':
+        check(digest(sdk/'SDK_MANIFEST.json') ==
+              '6747be755c29352fa8363a45f1250aaf0d7728f65753bd6fc3b84b899fd33ffb',
+              'this clone requires the reviewed Judas 2.6 SDK')
+        requested = 'clone-sdk26-v1'
+    else:
+        check(sha == 'e5cbec37ee53c6a8817bfa57c9fab6bb0f0defe7ba9908ddcf6a44715eb578ca',
+              'unknown checkpoint')
+        requested = 'clone-v1'
+    w = json.loads(raw)['lane']['clone']
 check(len(w)==2 and all(type(v) in (int,float) and math.isfinite(v) and abs(v)<16 for v in w),'bounds')
 source=out/'project'
 for path in ('Lane.judasproj','Scenes/lane.judas','Assets/replay.js.judasmeta'):

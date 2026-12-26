@@ -14,10 +14,9 @@ holdout. Keep the prior lane reinforcement comparison independent.
 
 ## Try it
 
-Use the public Linux SDK from Judas a38e0cfb28c395f0b3e2c5e9a7e44f0c73e8f9ef
-and the source-hidden guarded workspace described in game/README.md.
-Set SDK to the verified kit. Use fresh ignored directories. Keep the
-4 GiB total Studio output cap, 1 GiB per run and 5 GiB free.
+Set `SDK` to the [shared Linux SDK](../README.md#open-ai-studio).
+Use fresh ignored directories. Keep `out/` below 3 GiB, each run below
+1 GiB and at least 6 GiB free. Fit a new locked file when changing SDKs.
 
 ```sh
 python3 -B worker/bind.py "$SDK" balance-demo --fit
@@ -51,7 +50,7 @@ python3 -B worker/hinge.py "$SDK" out/rodplay tasks/hinge.json play out/rod2/loc
 python3 -B worker/hinge.py "$SDK" out/rodverify tasks/hinge.json verify out/rod2/locked.json "$APPROVED_HASH"
 ```
 
-Review the locked file before supplying its SHA-256. The recorded checkpoint
+Review the locked file before supplying its SHA-256. The historical development checkpoint
 is eecfee89b5273ee29984662b941ae9d75dd42265511ca39784f8d686f6c81504.
 Keep the original held-out data separate from later tuning. The play export
 uses independent seed 53001. Open out/rodplay/play-game/judas. Gold is

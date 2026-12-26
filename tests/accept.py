@@ -12,7 +12,11 @@ kit = sdk/'share/judas/editor-plugin/v1'
 studio = Path('out/ai-studio').resolve()
 project = sdk/'projects/ai_workshop/AI_Workshop.judasproj'
 scene = project.parent/'Scenes/main.judas'
-baseline = project.read_bytes(), scene.read_bytes()
+second = sdk/'projects/vehicle_v2_workshop/Vehicle_V2_Workshop.judasproj'
+documents = (project, scene, second, second.parent/'Scenes/workshop.judas')
+baseline = [path.read_bytes() for path in documents]
+version = json.loads((sdk/'BUILD_INFO.json').read_text())['version']
+renatus = tuple(map(int, version.split('.')[:2])) >= (2, 6)
 env = {k:v for k,v in os.environ.items() if not k.startswith('JUDAS_')}
 env.update(SDL_AUDIODRIVER='dummy', SDL_VIDEODRIVER='x11')
 for key in ('CONFIG', 'CACHE', 'DATA', 'STATE'):
@@ -25,7 +29,7 @@ def run(name, args, **extra):
                        timeout=180, check=True)
     text = log.read_text()
     assert ': FAIL' not in text
-    assert baseline == (project.read_bytes(), scene.read_bytes())
+    assert baseline == [path.read_bytes() for path in documents]
     print(name, 'passed', flush=True)
     return text
 
@@ -55,7 +59,8 @@ for api in ('opengl','vulkan'):
         if label == 'comparison':
             options = dict(JUDAS_EDITOR_PLUGIN=str(out/'second.so'))
         if mode == 'multi':
-            options = dict(JUDAS_EDITOR_PLUGINS=json.dumps(panels))
+            options = dict(JUDAS_EDITOR_PLUGINS=json.dumps(panels),
+                           JUDAS_EDITOR_AUTOTEST_SECOND_PROJECT=str(second))
         text = run(name, [sdk/'judas_editor',project], JUDAS_GRAPHICS=api,
                    JUDAS_EDITOR_AUTOTEST=str(out/name), JUDAS_EDITOR_AUTOTEST_PLAY_CYCLES='1',
                    JUDAS_EDITOR_AUTOTEST_PLUGIN=mode, **options)
@@ -68,7 +73,11 @@ for api in ('opengl','vulkan'):
         if mode != 'multi':
             assert 'drop preserved authored document: PASS' in text
         else:
-            assert 'independent job retirement: PASS' in text and 'undo after panel unload: PASS' in text
+            for check in ('edit and reload during job', 'independent job retirement',
+                          'undo after panel unload', 'set shutdown'):
+                assert check+': PASS' in text
+            if renatus:
+                assert 'project switch retires job and clears selection history: PASS' in text
         if label == 'comparison':
             result = next(s for s in text.splitlines() if s.startswith('Studio B result'))
             print(result)
@@ -81,7 +90,7 @@ game = out/'game'
 assert not list(game.rglob('plugin.so')) and b'judas_editor_plugin' not in (game/'judas').read_bytes()
 for api in ('opengl','vulkan'):
     script = out/(api+'.txt')
-    script.write_text(f'FRAMES 32\nFRAME_SECONDS 0.016666667\nENTITY 1\nSCREENSHOT 28 {out}/{api}.png\n')
+    script.write_text(f'FRAMES 32\nFRAME_SECONDS 0.016666667\nENTITY 1\nSCREENSHOT 28 {api}.png\n')
     log = run(api, [game/'judas'], JUDAS_GRAPHICS=api, JUDAS_TEST_SCRIPT=str(script))
     assert (out/(api+'.png')).is_file() and '\n31,' in log
 print('Scene SHA-256', hashlib.sha256(baseline[1]).hexdigest())

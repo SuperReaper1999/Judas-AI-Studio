@@ -1,13 +1,47 @@
 # AI Studio — a Judas plugin
 
 > [!WARNING]
-> **Requires Judas 2.5 or newer. Judas 2.5 is in QA and has not been released. Judas 2.4 and older are unsupported.**
+> **Use the [Judas 2.6 Alpha Linux SDK](https://github.com/SuperReaper1999/Project-Judas/releases/tag/v2.6.0-alpha.1). The minimum is Judas 2.5. Judas 2.4 and older are unsupported.**
 >
 > **Experimental, with limited validation and no warranty.** Only specific behaviours and configurations have been tested. AI Studio is not generally qualified for production. Review native plugin code before enabling it.
 
 AI Studio is a Linux editor plugin for building and testing simulated game behaviours. The examples cover small physics tasks, character recovery and closed-course driving. The portability check uses a small lane controller. Results from that controller do not establish support for arbitrary policies.
 
 [Apache-2.0](LICENSE) · [Attribution](NOTICE) · [Commercial game use and third-party terms](docs/LICENSING.md)
+
+## Open AI Studio
+
+Use a trusted Linux x86-64 SDK, Python 3.11+, Bash and a C11 compiler (`cc`).
+The default shared installation is `~/.local/share/Judas/SDKs/2.6.0-alpha.1`,
+with `judas_editor`, `judas_physics_runner` and `SDK_MANIFEST.json` at its root.
+Studio uses the installed tools and headers directly. Keep this checkout writable
+and separate from the SDK.
+
+```sh
+python3 -B studio.py --check
+python3 -B studio.py
+```
+
+1. In the AI Workshop, stay in Edit mode. Choose **Window → Editor plugins → ai-studio.tasks → Enable trusted plugin** after checking the library path. A trusted native panel runs with your account permissions.
+2. In **AI Studio | Train**, click a setting to change it, then **Start job**. The worker runs a small simulated task independently of the project. Opening the editor starts no training.
+3. Use **Pause job** or **Cancel job** to save progress. Reopen the same run and choose **Restore job**. At completion use **Browse checkpoints** to compare the 13 results.
+
+The bundled Workshop is a read-only example in a shared install. For your own
+work use `--project /path/to/Game.judasproj`. Use `--sdk "/path/to/linux-sdk"`
+on each command for another trusted installation. No package is downloaded.
+The default run folders are `out/tasks-2-6` and `out/lane-2-6`. Use a fresh
+`--run` for different settings or when changing Python, worker or SDK builds.
+Checkpoints from another build must be restored with the original tools.
+
+```sh
+python3 -B studio.py --renderer vulkan --run first
+python3 -B studio.py --panel lane --run lane-01
+python3 -B studio.py --panel drop
+```
+
+The Lane and Drop entries are `ai-studio.lane` and `ai-studio` in the same menu.
+See [2.6 checks and limits](docs/SDK26.md) for the verified package, storage
+requirements and differences from the original experiments.
 
 ## Examples and evidence
 
@@ -36,27 +70,26 @@ A game developer should be able to select a behaviour, demonstrate it, train it 
 
 CrazyIdea can supply engine-independent world geometry, routes, assets and variation metadata. Animation tools and SuperKenimatics (SK) supply reviewed clips and contact annotations. Studio consumes versioned inputs, records their provenance, and returns behaviours to the game's ordinary build. Judas remains MIT and owns simulation, scripting, presentation and game export. No training libraries enter Judas. No sibling checkout or online account should be needed.
 
-## Development baseline
+## Building a standalone Drop panel
 
-Linux x86-64. Use a verified Judas 2.5+ development SDK with the public plugin kit and compatible worker APIs. Older proof records refer to internal Experimental commits, some labelled 2.4 before the version change. Check the SDK receipt, kit contents and header hash as well as engine identity. The frozen 2.4 candidate lacks the kit. Kit v1, bundle schema 1, descriptor ABI 1–5 and individual plugin versions are independent numbers. No Windows editor target.
-
-From the Studio root in Bash, set SDK to the absolute verified SDK directory. Python 3 and a native Linux C compiler are required. Build outputs stay under ignored `out/`.
+For the lower-level build scripts, set `SDK` to the trusted package root.
+The default example below uses the same shared install as `studio.py`.
+The v1 kit, schema 1 manifest, plugin ABI 1–5 and individual panel versions
+use separate numbering. Historical experiments used development snapshots
+before 2.5 shipped. Those build identifiers describe the original evidence.
 
 ```sh
-set -e
+SDK="$HOME/.local/share/Judas/SDKs/2.6.0-alpha.1"
 bash build.sh "$SDK"
-kit="$SDK/share/judas/editor-plugin/v1"
-unset JUDAS_EDITOR_PLUGIN
-panels=$(python3 -B "$kit/bundle.py" "$PWD/out/ai-studio")
-JUDAS_EDITOR_PLUGINS="$panels" "$SDK/judas_editor" "$SDK/projects/ai_workshop/AI_Workshop.judasproj"
+python3 -B "$SDK/share/judas/editor-plugin/v1/bundle.py" out/ai-studio
 ```
 
-Open **Window → Editor plugins → ai-studio**, check the path and explicitly enable. Native code executes with your privileges. Only load reviewed binaries. Drag the AI Studio tab to dock it.
+The command prints the bundle entry. Open it with `python3 -B studio.py --panel drop`, enable `ai-studio` as above and drag the AI Studio tab to dock it.
 
 In Edit mode select **A** (2 m, 480 ticks) or **B** (5 m, 240 ticks) and click **Run drop**. Watch progress or cancel. The result view shows the last completed run per preset, end centre height, peak downward speed and observed wall time. Choose **Back to presets** to repeat or switch. **Compare results** recalls the table after cancellation. Scroll or resize a short dock. The time includes editor scheduling and any time hidden until the panel next sees completion. It is not a physics benchmark. Reload clears results.
 
 See [P1 checks and limitations](docs/P1.md). P2 adds a separate [command-line control experiment](docs/P2.md) and [measured results](docs/P2-results.md).
-It requires an SDK with judas_physics_runner from Judas Experimental e05e81db.
+The shared SDK supplies the required `judas_physics_runner`.
 The CLI remains available separately from the dock. No policy is deployed into games.
 
 ## Repository layout and planned additions

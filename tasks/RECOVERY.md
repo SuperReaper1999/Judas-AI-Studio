@@ -1,10 +1,10 @@
 # Supported recovery on a heavier sole
 
-First character experiment, based on Studio 82d02a7. Use a fresh Studio output area and the public Linux SDK a38e0cfb28c395f0b3e2c5e9a7e44f0c73e8f9ef with stock tests/recovery_lab from Judas 1c47bf31. Run from the Studio root in a desktop session. Python 3, the lab's Python prerequisites including NumPy, and FFmpeg with drawtext and x264 are needed for validation and video. Keep the generated stock assets local. No model runtime or plugin is needed to play.
+First character experiment, based on Studio 82d02a7. The original experiment used the development SDK `a38e0cfb` with the stock lab from `1c47bf31`. To repeat it on 2.6, use a fresh output area and set `J` to the matching Judas source containing `tests/recovery_lab` and `projects/animation_studio`. These authoring inputs are separate from the installed SDK. Use `B` for all executable tools. Run from the Studio root in a desktop session. Python 3, the lab's Python prerequisites including NumPy, and FFmpeg with drawtext and x264 are needed for validation and video. Keep the generated stock assets local. No model runtime or plugin is needed to play.
 
 ```bash
 J="$(realpath ../Project-Judas)"
-B="$J/build/p4-sdk"
+B="$HOME/.local/share/Judas/SDKs/2.6.0-alpha.1"
 mkdir -p out
 python3 -B tasks/recovery.py "$J" "$B" p6fit1
 for mode in compare injury qualify; do

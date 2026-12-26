@@ -8,6 +8,9 @@ import sys
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root))
 import launch
+sys.path.insert(0,str(root/'worker'))
+import job
+import lane
 
 sdk, kit, editor = [Path(arg).resolve() for arg in sys.argv[1:4]]
 prefix = sys.argv[4]
@@ -16,6 +19,12 @@ scene = fixture.parent/'Scenes/main.judas'
 before = (scene.read_bytes(),fixture.read_bytes())
 entry = dict(launch.build(sdk,kit),id='worker')
 baseline = json.loads((root/'evidence/p2/report.json').read_text())
+# Same seeds and policies on both builds. Numeric traces are runner-specific.
+release = json.loads((root/'evidence/sdk26/lane.json').read_text())
+if lane.digest(sdk/'judas_physics_runner') == release['judas_physics_runner']:
+    assert lane.digest(sdk/'SDK_MANIFEST.json') == release['SDK_MANIFEST.json']
+    assert all(release[key] == baseline[key] for key in ('policies','winner'))
+    baseline = release
 reference = None
 for api in ('opengl','vulkan'):
     name = prefix+'-'+api
@@ -43,7 +52,12 @@ for api in ('opengl','vulkan'):
         else:
             results = json.loads((run/'result.json').read_text())
             assert all(results[key]==baseline[key] for key in ('policies','validation','winner','scores'))
-            assert len(data['records']) == 2570
+            assert len(data['records']) == job.TOTAL == 2570
+            if baseline is release:
+                assert job.checksum(data['records']) == release['records_sha256']
+            if mode == 'worker-restore':
+                cancelled = json.loads((folder/'cancelled.json').read_text())['records']
+                assert data['records'][:len(cancelled)] == cancelled
             if reference is None:
                 reference = data['records']
             assert reference == data['records']

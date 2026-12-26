@@ -1,6 +1,6 @@
 # P4 • live lane qualification
 
-Use the Linux SDK from Judas Experimental a38e0cfb28c395f0b3e2c5e9a7e44f0c73e8f9ef.
+Use the [shared Linux SDK](../README.md#open-ai-studio). The original evidence below used development build `a38e0cfb`.
 The lane is a synthetic controller fixture. It uses the two locked search43 gains
 from evidence/p2/locked.json directly. The runner supplies only the initial
 state for unseen seed 30001. The game reads current position and speed and
@@ -13,8 +13,9 @@ also recomputes after a zero command, including a version reset.
 Start from Studio with an isolated HOME and a fresh ignored output path for
 each suite. Use the guarded workspace runner with a read-only SDK, a display,
 dummy audio and no engine source visible. The presentation observer is the
-external diagnostic library from the Judas build. Keep 5 GiB free, 1 GiB per
-run and 4 GiB total under out. Use Python without assertion stripping.
+external diagnostic library from the Judas build, required only for the last two
+performance commands. Keep 6 GiB free, under 1 GiB per run and `out/` below
+3 GiB for the Studio worker. Keep Python assertions enabled.
 
 ```sh
 bash game/run.sh "$SDK" out/lane-proof

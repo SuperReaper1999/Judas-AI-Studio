@@ -16,7 +16,11 @@ class Bench:
         self.sdk=sdk
         self.game=self.out/'game'
         self.source=engine/'projects/vehicle_v2_workshop'
-        shutil.copytree(self.source,self.game)
+        # Installed workshops can be read-only. Only the new working copy is editable.
+        shutil.copytree(self.source,self.game,copy_function=shutil.copyfile)
+        for directory, _, _ in os.walk(self.game):
+            folder=Path(directory)
+            folder.chmod(folder.stat().st_mode | 0o200)
         self.proj=self.game/'Vehicle_V2_Workshop.judasproj'
         self.proj.write_text(self.proj.read_text().replace('Vehicles V2 Workshop','Studio Circuit'))
         self.scene=self.game/'Scenes/workshop.judas'
